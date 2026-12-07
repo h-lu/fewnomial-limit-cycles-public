@@ -2,7 +2,9 @@
 
 Haibo Lu · Shanghai Institute of Technology · [ORCID](https://orcid.org/0009-0000-2717-5968)
 
-[Main paper](paper/main.pdf) · [Low-term supplement](paper/low-N-supplement.pdf) · [Complete download](paper/fewnomial-r37.zip)
+[Main paper](paper/main.pdf) · [Low-term supplement](paper/low-N-supplement.pdf) · [Complete download](paper/fewnomial-r37.zip) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24575586)
+
+**Main result:** under the simultaneous budget of exactly $N$ monomials and degree at most $N-1$, one rational planar polynomial vector field can have at least $N^2\log_2 N-O(N^2)$ coexisting hyperbolic limit cycles.
 
 ## What the paper proves
 
